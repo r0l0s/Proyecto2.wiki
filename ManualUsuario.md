@@ -1,6 +1,6 @@
 # Manual de Usuario
 
-Este manual explica paso a paso cómo utilizar el sistema, incluyendo capturas de pantalla (se indica el lugar con: **---captura de pantalla---**).
+Este manual explica paso a paso cómo utilizar el sistema, incluyendo capturas de pantalla.
 
 ---
 
@@ -8,7 +8,7 @@ Este manual explica paso a paso cómo utilizar el sistema, incluyendo capturas d
 
 Al ejecutar el programa, aparecerá la ventana principal donde se pueden gestionar personas, el árbol genealógico y las rutas del grafo.
 
----captura de pantalla---
+<img width="1014" height="532" alt="Screenshot 2025-12-03 123749" src="https://github.com/user-attachments/assets/d8ad314f-c311-4e8c-9752-c38d84f4b11f" />
 
 ---
 
@@ -21,11 +21,12 @@ Al ejecutar el programa, aparecerá la ventana principal donde se pueden gestion
    - Coordenadas (latitud y longitud)
    - Fotografía (opcional)
 
----captura de pantalla---
+<img width="1012" height="535" alt="Screenshot 2025-12-03 123830" src="https://github.com/user-attachments/assets/c091c53a-4c21-4273-b859-81d8bcba4f79" />
 
 3. Presionar **Guardar persona**.
 
 La persona quedará registrada en el sistema.
+<img width="1014" height="532" alt="Screenshot 2025-12-03 123749" src="https://github.com/user-attachments/assets/0f2457b2-2a21-4217-85cf-1fc6516d9273" />
 
 ---
 
@@ -37,7 +38,6 @@ La persona quedará registrada en el sistema.
 3. Elegir la persona que será el padre.
 4. Confirmar.
 
----captura de pantalla---
 
 ---
 
@@ -45,28 +45,8 @@ La persona quedará registrada en el sistema.
 
 Proceso idéntico al anterior.
 
----captura de pantalla---
-
 ---
 
-## 3.3 Agregar un hijo
-
-1. Seleccionar al padre o la madre.
-2. Clic en **Agregar Hijo**.
-3. Elegir o crear al hijo.
-4. Confirmar.
-
----captura de pantalla---
-
----
-
-## 3.4 Agregar un esposo(a)
-
-1. Seleccionar la persona.
-2. Clic en **Asignar Esposo(a)**.
-3. Elegir la pareja.
-
----captura de pantalla---
 
 ---
 
@@ -74,11 +54,10 @@ Proceso idéntico al anterior.
 
 En la sección **"Vista del Árbol"**, el sistema muestra la estructura de relaciones.
 
-- Se ven padres, madres, hijos y esposos.
+- Se ve toda la familia.
 - No se muestran duplicados.
 - Los nodos están organizados por generaciones.
 
----captura de pantalla---
 
 ---
 
@@ -88,8 +67,6 @@ En la sección **"Vista del Árbol"**, el sistema muestra la estructura de relac
 2. Elegir un nombre de archivo.
 3. Confirmar guardado.
 
----captura de pantalla---
-
 ---
 
 # 6. Cargar un árbol desde JSON
@@ -98,7 +75,6 @@ En la sección **"Vista del Árbol"**, el sistema muestra la estructura de relac
 2. Seleccionar el archivo previamente guardado.
 3. El sistema reconstruirá todas las relaciones.
 
----captura de pantalla---
 
 ---
 
@@ -107,14 +83,12 @@ En la sección **"Vista del Árbol"**, el sistema muestra la estructura de relac
 1. Ir a la sección **Mapa** o **Grafo**.
 2. Se mostrará el mapa centrado en la ubicación inicial.
 
----captura de pantalla---
 
 ### 7.1 Ver ubicación de una persona
 1. Seleccionar una persona.
 2. Mostrar en mapa.
 3. Aparecerá un marcador en su ubicación.
 
----captura de pantalla---
 
 ---
 
@@ -124,13 +98,11 @@ En la sección **"Vista del Árbol"**, el sistema muestra la estructura de relac
 2. Presionar **Calcular ruta más corta**.
 3. El sistema usa Dijkstra y muestra el camino.
 
----captura de pantalla---
 
 ---
 
 # 9. Exportar el cálculo o generar reporte (si se implementa)
 
----captura de pantalla---
 
 ---
 
